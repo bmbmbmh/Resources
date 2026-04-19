@@ -1,0 +1,29 @@
+────────────────────────────────────────
+- 
+. 
+: 
+> 
+~ 
+' 
+────────────────────────────────────────
+- git clone https://github.com/ABOV-MCU/CodeGen-M.git 할 때 에러가 발생하면
+   . git clone https://TOKEN@github.com/ABOV-MCU/CodeGen-M.git 으로 입력하면 "git-hub Sign-in.png" 화면이 열리고
+   . 이것을 선택하면 "Authorize.png" 화면이 열리고 계속 작업을 함
+   . 맨끝에 메일에서 받은 코드를 복사 하라는 것 까지 하면 등록됨
+   . 이것을 윈도에서 열때 항상 동작하게 하려면
+     > git config --global credential.helper manager 한후
+   . cmdkey /list  명령을 입력하여
+     > 대상: LegacyGeneric:target=git:https://github.com
+     > 유형: 일반
+     > 사용자: ABOV-MCU
+     > 로컬 컴퓨터 지속
+     이 있으면 ok 다음부터는
+     https://github.com/ABOV-MCU/CodeGen-M.git 만 해도 된다. 
+────────────────────────────────────────
+✔ 여러 계정 전환 방법
+✔ GitHub 계정 충돌 해결 (회사/개인 분리)
+✔ PAT(Token) 기반 인증 구조
+
+   . 
+   . 
+
