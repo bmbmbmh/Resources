@@ -1,0 +1,5 @@
+codex-plugin-cc
+  :claude Code용 공식 codex 플러그인
+  : 리포지토리 이름은 openai/codex-plugin-cc
+  : 관련 url - https://goddaehee.tistory.com/571
+superpower
